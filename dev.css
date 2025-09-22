@@ -1,0 +1,278 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+img {
+    height: 100%;
+    width: 100%;
+}
+
+.dev_0 {}
+
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+.dev_1 {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+
+}
+
+
+.dev_2 {
+    background-image: linear-gradient(rgb(0, 255, 72), rgb(0, 26, 255));
+    padding: 20px;
+}
+
+.dev_3 {
+    color: aquamarine;
+
+}
+
+.dev_4 {
+    background-color: transparent;
+    color: white;
+    padding: 10px;
+    border-top: none;
+}
+
+.dev_5 {
+    background-color: green;
+    padding: 2px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+}
+
+span {
+    text-align: center;
+    padding-left: 350px;
+    ;
+
+}
+
+.dev_6 {
+    text-align: center;
+    text-decoration: underline;
+    background-color: silver;
+    padding: 20px;
+}
+
+.what_we_do {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.dev_7 {
+    background-color: white;
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+.dev_8 {
+    background-color: blue;
+    text-align: center;
+    color: white;
+    
+
+}
+
+.dev_9 {
+    background-color: blue;
+    padding: 20px;
+}
+
+.dev_10 {
+    text-align: center;
+    justify-content: space-evenly;
+    display: flex;
+    padding: 20px;
+
+}
+
+.dev_11 {
+    background-color: white;
+    border: 1px solid;
+    margin-right: 10px;
+
+    padding: 20px;
+    width: 200px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.dev_14 {
+
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+
+.dev_15 {
+    border-radius: 50%;
+    width: 140px;
+    height: 140px;
+    border: 1px;
+}
+
+.lorem {
+    padding-bottom: 7px;
+}
+
+.te_em {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.john {
+    color: blue;
+    text-align: center;
+}
+
+.y6_yf {
+    text-align: center;
+}
+
+.sec_tion {
+    background-color: silver;
+}
+
+.dev_16 {
+    padding-top: 60px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.open_source {
+    font-size: 35px;
+}
+
+.dev_17 {
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+    background-color: blue;
+    padding: 20px;
+}
+
+.service {
+    color: white;
+}
+
+.cla_ss {
+    color: white
+}
+.inter{
+    font-size: 25px;
+}
+.elit{
+    font-size: 20px;
+}
+.HOW{
+    color: white;
+}
+
+@media (max-width:768px) {
+    .dev_1 {
+        display: block;
+        justify-content: space-between;
+        color: white;
+        overflow: scroll;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .dev_3 {
+        color: aquamarine;
+        font-size: 25px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .dev_7 {
+        background-color: white;
+        display: block;
+        justify-content: center;
+        justify-content: space-evenly;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .dev_7 p {
+        padding-bottom: 20px;
+        font-size: 20px;
+        text-align: center;
+        padding: 20px
+    }
+
+    .dev_10 {
+        text-align: center;
+        justify-content: space-evenly;
+        display: flex;
+        padding: 20px;
+
+    }
+
+    
+
+    .dev_11 {
+        display: block;
+        background-color: white;
+        border: 1px solid;
+        margin-right: 10px;
+        text-align: center;
+        padding: 20px;
+        width: 200px;
+        margin: 20px;
+        margin-left: 45px;
+    }
+
+    .dev_10 {
+        display: block;
+        text-align: center;
+        justify-content: space-evenly;
+        text-align: center;
+        padding: 20px;
+    }
+    .dev_4 {
+        background-color: transparent;
+        color: white;
+        padding: 10px;
+        border-top: none;
+        display: block;
+        margin-left: 90px;
+    }
+    .dev_14 {
+
+        display: block;
+        justify-content: space-evenly;
+        padding: 10px;
+    }
+    .dev_15 {
+        border-radius: 50%;
+        width: 90%;
+        height: 90%;
+        border: 1px;
+        margin-left: 20px;
+    }
+    .dev_17 {
+        display: flex;
+        text-align: center;
+        justify-content: space-evenly;
+        background-color: blue;
+        padding: 20px;
+
+    }
+}
